@@ -1,26 +1,51 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  /* Typography — Inter */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* Colors — design tokens dari Figma "Example Project" */
+  --color-ink: #333333;        /* Gray 1 — teks utama */
+  --color-ink-2: #4f4f4f;      /* Gray 2 */
+  --color-ink-3: #828282;      /* Gray 3 — teks sekunder */
+  --color-line: #bdbdbd;       /* Gray 4 — border */
+  --color-divider: #e0e0e0;    /* Gray 5 */
+  --color-surface: #f2f2f2;    /* Gray 6 */
+  --color-page: #f9fafb;       /* background halaman */
+  --color-primary: #1b87f5;    /* biru brand */
+  --color-primary-dark: #2255c4;
+  --color-navy: #2a3b4d;       /* footer */
+  --color-success: #14a44b;
+  --color-warning: #e8a114;
+  --color-danger: #e5342e;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --shadow-card: 0px 10px 20px rgba(92, 115, 160, 0.07);
+
+  --radius-card: 25px;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-page);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Heading section dengan bar biru vertikal di kiri (persis desain) */
+.section-bar {
+  border-left: 4px solid var(--color-primary);
+  padding-left: 12px;
+}
+
+/* Line clamp helper */
+.clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
