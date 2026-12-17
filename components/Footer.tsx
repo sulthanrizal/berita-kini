@@ -12,7 +12,7 @@ export default function Footer() {
         {/* Brand */}
         <div>
           <div className="flex items-center gap-2.5">
-            <LogoMark className="h-10 w-10 text-white" />
+            <LogoMark className="h-10 w-10" color="#FFFFFF" />
             <span className="text-2xl font-medium">
               Berita <span className="font-bold">Kini</span>
             </span>
